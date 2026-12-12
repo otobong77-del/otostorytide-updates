@@ -1,8 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.6.0",
-  "size": 54409905,
-  "sha256": "34d9a22e6775183117fdcb66713cd4f1a37e2b64bcb5a22c9cf342c0c3108b11",
-  "url": "https://raw.githubusercontent.com/otobong77-del/otostorytide-updates/v1.6.0/OtoStoryTide.apk",
-  "changelog": "v1.6.0: Worker CORS/timeout/NDJSON chunked chapter streaming, cascading high-res front covers, 7-site parity, Calibre OPF metadata, Catalog & Author Directory tab, and uncensored Multimodal Studio hooks."
+  "versionCode": 28,
+  "versionName": "1.6.1",
+  "size": 54414082,
+  "sha256": "228f2513512eb048205e442a505c3e40fd03739b1d0606aec1dcc7220b8061c6",
+  "url": "https://raw.githubusercontent.com/otobong77-del/otostorytide-updates/v1.6.1/OtoStoryTide.apk"
 }
